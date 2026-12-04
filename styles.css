@@ -289,8 +289,79 @@ button:focus-visible {
   background: rgba(244, 239, 232, 0.07);
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: none;
+}
+
 .header-cta {
   flex: none;
+}
+
+/* language switch: both flags, the active one highlighted */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(244, 239, 232, 0.05);
+}
+
+.lang-switch__opt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.45rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.lang-switch__opt svg {
+  display: block;
+  width: 18px;
+  height: 12px;
+  flex: none;
+  border-radius: 2px;
+  overflow: hidden;
+  opacity: 0.55;
+  transition: opacity 0.18s ease;
+}
+
+.lang-switch__opt:hover {
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+
+.lang-switch__opt:hover svg {
+  opacity: 0.85;
+}
+
+.lang-switch__opt[aria-pressed="true"],
+.lang-switch__opt.is-active {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.lang-switch__opt[aria-pressed="true"] svg,
+.lang-switch__opt.is-active svg {
+  opacity: 1;
+}
+
+/* without JS the copy can't be swapped, so the control is hidden */
+html:not(.js) .lang-switch {
+  display: none;
 }
 
 /* ---------------------------------------------------------------- hero */
@@ -847,15 +918,58 @@ button:focus-visible {
 }
 
 @media (max-width: 860px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    grid-template-areas:
+      "brand brand toggle"
+      "nav nav cta";
+    align-items: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .brand {
+    grid-area: brand;
+  }
+
+  .header-actions {
+    display: contents;
+  }
+
+  .header-cta {
+    grid-area: cta;
+    justify-self: end;
+  }
+
   .site-nav {
-    order: 3;
+    grid-area: nav;
     width: 100%;
+    min-width: 0;
     padding-top: 0.15rem;
     border-top: 1px solid var(--line);
-    margin-top: 0.15rem;
+  }
+
+  .lang-switch {
+    grid-area: toggle;
+    justify-self: end;
   }
 
   .brand__name small {
+    display: none;
+  }
+}
+
+/* On phones the header CTA steps aside: the hero button and the floating
+   WhatsApp button already carry the call to action, and the nav needs the room. */
+@media (max-width: 560px) {
+  .header-inner {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand toggle"
+      "nav nav";
+  }
+
+  .header-cta {
     display: none;
   }
 }

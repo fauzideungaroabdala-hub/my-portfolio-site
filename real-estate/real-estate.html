@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Real Estate Films | Fauzi de Ungaro</title>
-  <meta name="description" content="Cinematic real estate films for listings and social media: filming, editing and delivery by Fauzi de Ungaro." />
+  <title data-i18n="Video immobiliari | Fauzi de Ungaro">Real Estate Films | Fauzi de Ungaro</title>
+  <meta name="description" content="Cinematic real estate films for listings and social media: filming, editing and delivery by Fauzi de Ungaro." data-i18n-content="Video immobiliari cinematografici per annunci e social: riprese, montaggio e consegna di Fauzi de Ungaro." />
   <link rel="canonical" href="https://fauzideungaro.com/real-estate/real-estate.html" />
   <meta name="theme-color" content="#0b0b0d" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://fauzideungaro.com/real-estate/real-estate.html" />
-  <meta property="og:title" content="Real Estate Films | Fauzi de Ungaro" />
-  <meta property="og:description" content="Cinematic real estate films that highlight space, light and architecture — for listings and social media." />
+  <meta property="og:title" content="Real Estate Films | Fauzi de Ungaro" data-i18n-content="Video immobiliari | Fauzi de Ungaro" />
+  <meta property="og:description" content="Cinematic real estate films that highlight space, light and architecture — for listings and social media." data-i18n-content="Video immobiliari che mettono in risalto spazi, luce e architettura, per annunci e social." />
   <meta property="og:image" content="https://fauzideungaro.com/assets/work/casa-nanni-villa-secreta.jpg" />
   <meta property="og:image:alt" content="Casa Nanni — villa on Isola d'Elba" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -27,10 +27,11 @@
   <link rel="stylesheet" href="styles-real-estate.css" />
 
   <script>document.documentElement.classList.add("js");</script>
+  <script src="../lang.js" defer></script>
 </head>
 
 <body class="theme-gold">
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main" data-i18n="Vai al contenuto">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
@@ -38,17 +39,40 @@
       <span class="brand__mark" aria-hidden="true">FU</span>
       <span class="brand__name">
         Fauzi de Ungaro
-        <small>Real estate films</small>
+        <small data-i18n="Video immobiliari">Real estate films</small>
       </span>
     </a>
 
-    <nav class="site-nav" aria-label="Primary">
-      <a href="../index.html">Portfolio</a>
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
+    <nav class="site-nav" aria-label="Primary" data-i18n-aria="Navigazione principale">
+      <a href="../index.html" data-i18n="Portfolio">Portfolio</a>
+      <a href="#work" data-i18n="Lavori">Work</a>
+      <a href="#contact" data-i18n="Contatti">Contact</a>
     </nav>
 
-    <a class="btn btn--accent btn--sm header-cta" href="#contact">Book a shoot</a>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="Lingua">
+        <button type="button" class="lang-switch__opt" data-set-lang="it" aria-pressed="false" aria-label="Italiano" title="Italiano">
+          <svg viewBox="0 0 3 2" aria-hidden="true" focusable="false">
+            <rect width="1" height="2" fill="#009246" />
+            <rect x="1" width="1" height="2" fill="#fff" />
+            <rect x="2" width="1" height="2" fill="#ce2b37" />
+          </svg>
+          <span aria-hidden="true">IT</span>
+        </button>
+        <button type="button" class="lang-switch__opt" data-set-lang="en" aria-pressed="true" aria-label="English" title="English">
+          <svg viewBox="0 0 60 40" aria-hidden="true" focusable="false">
+            <rect width="60" height="40" fill="#012169" />
+            <path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="7" />
+            <path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="3" />
+            <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13" />
+            <path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="8" />
+          </svg>
+          <span aria-hidden="true">EN</span>
+        </button>
+      </div>
+
+      <a class="btn btn--accent btn--sm header-cta" href="#contact" data-i18n="Prenota una ripresa">Book a shoot</a>
+    </div>
   </div>
 </header>
 
@@ -62,22 +86,22 @@
     <div class="hero__scrim"></div>
 
     <div class="wrap hero__inner">
-      <p class="eyebrow">Real estate films</p>
+      <p class="eyebrow" data-i18n="Video immobiliari">Real estate films</p>
 
-      <h1 class="hero__title">
+      <h1 class="hero__title" data-i18n="Video che<br /><em>vendono gli spazi.</em>">
         Films that<br />
         <em>sell spaces.</em>
       </h1>
 
-      <p class="hero__lede">
+      <p class="hero__lede" data-i18n="Video immobiliari cinematografici che mettono in risalto spazi, luce e architettura, per annunci e social.">
         Cinematic property videos that highlight space, light and architecture —
         for listings and for social media.
       </p>
 
       <div class="hero__actions">
-        <a class="btn btn--accent" href="#contact">Book a shoot</a>
+        <a class="btn btn--accent" href="#contact" data-i18n="Prenota una ripresa">Book a shoot</a>
         <a class="btn btn--ghost" href="#work">
-          See the work
+          <span data-i18n="Guarda i lavori">See the work</span>
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
@@ -91,29 +115,29 @@
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="eyebrow">What you get</p>
-          <h2>Filmed, edited, ready to post.</h2>
+          <p class="eyebrow" data-i18n="Cosa ottieni">What you get</p>
+          <h2 data-i18n="Ripreso, montato, pronto da pubblicare.">Filmed, edited, ready to post.</h2>
         </div>
-        <p>From luxury villas to apartments — I handle the filming, the edit, and a delivery made for listings and social media.</p>
+        <p data-i18n="Da ville di lusso ad appartamenti: mi occupo delle riprese, del montaggio e di una consegna pensata per annunci e social.">From luxury villas to apartments — I handle the filming, the edit, and a delivery made for listings and social media.</p>
       </div>
 
       <div class="services reveal">
         <article class="service">
           <p class="service__num">01</p>
-          <h3>Filming</h3>
-          <p>Space, light and architecture, filmed to show the property at its best.</p>
+          <h3 data-i18n="Riprese">Filming</h3>
+          <p data-i18n="Spazi, luce e architettura ripresi per mostrare l’immobile al meglio.">Space, light and architecture, filmed to show the property at its best.</p>
         </article>
 
         <article class="service">
           <p class="service__num">02</p>
-          <h3>Editing</h3>
-          <p>The cut, the pacing and the grade — built around how people watch property.</p>
+          <h3 data-i18n="Montaggio">Editing</h3>
+          <p data-i18n="Il montaggio, il ritmo e la color: costruiti su come la gente guarda gli immobili.">The cut, the pacing and the grade — built around how people watch property.</p>
         </article>
 
         <article class="service">
           <p class="service__num">03</p>
-          <h3>Delivery</h3>
-          <p>Delivered in the formats you need for the listing and for social media.</p>
+          <h3 data-i18n="Consegna">Delivery</h3>
+          <p data-i18n="Consegnato nei formati che servono per l’annuncio e per i social.">Delivered in the formats you need for the listing and for social media.</p>
         </article>
       </div>
     </div>
@@ -124,10 +148,10 @@
     <div class="wrap">
       <div class="section__head reveal">
         <div>
-          <p class="eyebrow">Property films</p>
+          <p class="eyebrow" data-i18n="Video di immobili">Property films</p>
           <h2>Casa Nanni.</h2>
         </div>
-        <a class="section__link" href="https://www.youtube.com/@casananni" target="_blank" rel="noopener">YouTube channel →</a>
+        <a class="section__link" href="https://www.youtube.com/@casananni" target="_blank" rel="noopener" data-i18n="Canale YouTube →">YouTube channel →</a>
       </div>
 
       <div class="work-grid">
@@ -142,7 +166,7 @@
           <div class="work-card__meta">
             <p class="client">Casa Nanni</p>
             <h3>A Villa Secreta da Toscana</h3>
-            <p class="kind">Isola d’Elba — property film</p>
+            <p class="kind" data-i18n="Isola d’Elba — video immobiliare">Isola d’Elba — property film</p>
           </div>
         </article>
 
@@ -156,7 +180,7 @@
           <div class="work-card__meta">
             <p class="client">Casa Nanni</p>
             <h3>Villa Histórica com Vinhedos</h3>
-            <p class="kind">Toscana — property film</p>
+            <p class="kind" data-i18n="Toscana — video immobiliare">Toscana — property film</p>
           </div>
         </article>
 
@@ -170,7 +194,7 @@
       <div class="section__head reveal">
         <div>
           <p class="eyebrow">Reels</p>
-          <h2>Vertical cuts.</h2>
+          <h2 data-i18n="Montaggi verticali.">Vertical cuts.</h2>
         </div>
         <a class="section__link" href="https://www.instagram.com/casananni.it/" target="_blank" rel="noopener">Instagram →</a>
       </div>
@@ -178,35 +202,35 @@
       <div class="work-grid">
 
         <article class="work-card reveal">
-          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DSZhjghjCA5/" target="_blank" rel="noopener" aria-label="Watch real estate reel 1 on Instagram">
+          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DSZhjghjCA5/" target="_blank" rel="noopener" aria-label="Watch real estate reel 1 on Instagram" data-i18n-aria="Guarda il reel immobiliare 1 su Instagram">
             <img src="../assets/ig1.jpg" alt="Casa Nanni real estate reel 1" width="800" height="450" loading="lazy" />
           </a>
           <div class="work-card__meta">
             <p class="client">Casa Nanni</p>
             <h3>Reel · 01</h3>
-            <p class="kind">Vertical property cut</p>
+            <p class="kind" data-i18n="Video verticale immobiliare">Vertical property cut</p>
           </div>
         </article>
 
         <article class="work-card reveal">
-          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DPQzSVnDMkE/" target="_blank" rel="noopener" aria-label="Watch real estate reel 2 on Instagram">
+          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DPQzSVnDMkE/" target="_blank" rel="noopener" aria-label="Watch real estate reel 2 on Instagram" data-i18n-aria="Guarda il reel immobiliare 2 su Instagram">
             <img src="../assets/ig2.jpg" alt="Casa Nanni real estate reel 2" width="800" height="450" loading="lazy" />
           </a>
           <div class="work-card__meta">
             <p class="client">Casa Nanni</p>
             <h3>Reel · 02</h3>
-            <p class="kind">Vertical property cut</p>
+            <p class="kind" data-i18n="Video verticale immobiliare">Vertical property cut</p>
           </div>
         </article>
 
         <article class="work-card reveal">
-          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DTLDRXuDYIE/" target="_blank" rel="noopener" aria-label="Watch real estate reel 3 on Instagram">
+          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DTLDRXuDYIE/" target="_blank" rel="noopener" aria-label="Watch real estate reel 3 on Instagram" data-i18n-aria="Guarda il reel immobiliare 3 su Instagram">
             <img src="../assets/ig3.jpg" alt="Casa Nanni real estate reel 3" width="800" height="450" loading="lazy" />
           </a>
           <div class="work-card__meta">
             <p class="client">Casa Nanni</p>
             <h3>Reel · 03</h3>
-            <p class="kind">Vertical property cut</p>
+            <p class="kind" data-i18n="Video verticale immobiliare">Vertical property cut</p>
           </div>
         </article>
 
@@ -217,9 +241,9 @@
   <!-- CONTACT -->
   <section class="section contact" id="contact">
     <div class="wrap">
-      <p class="eyebrow">Contact</p>
-      <h2>Let’s work together.</h2>
-      <p class="lede">
+      <p class="eyebrow" data-i18n="Contatti">Contact</p>
+      <h2 data-i18n="Lavoriamo insieme.">Let’s work together.</h2>
+      <p class="lede" data-i18n="Devi vendere o mettere in affitto un immobile? Mandami l’indirizzo e la scadenza: WhatsApp è il modo più veloce per raggiungermi.">
         Selling or listing a property? Send me the address and your deadline —
         WhatsApp is the quickest way to reach me.
       </p>
@@ -259,14 +283,14 @@
   <div class="wrap footer-inner">
     <p>© <span id="year">2026</span> Fauzi de Ungaro</p>
     <p>
-      <a href="../index.html">Portfolio</a> ·
+      <a href="../index.html" data-i18n="Portfolio">Portfolio</a> ·
       <a href="mailto:fauzideungaro.abdala@gmail.com">Email</a> ·
-      <a href="#top">Back to top</a>
+      <a href="#top" data-i18n="Torna su">Back to top</a>
     </p>
   </div>
 </footer>
 
-<a class="contact-fab" href="https://wa.me/393334387334?text=Hi%20Fauzi%2C%20I%20need%20a%20real%20estate%20video.%20The%20property%20is%3A%20" target="_blank" rel="noopener" aria-label="Chat with Fauzi on WhatsApp">
+<a class="contact-fab" href="https://wa.me/393334387334?text=Hi%20Fauzi%2C%20I%20need%20a%20real%20estate%20video.%20The%20property%20is%3A%20" target="_blank" rel="noopener" aria-label="Chat with Fauzi on WhatsApp" data-i18n-aria="Scrivi a Fauzi su WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
     <path d="M20.5 11.6a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3-.5L4 21l1.7-4.2a8.3 8.3 0 0 1-1.2-4.3 8.4 8.4 0 0 1 8.5-8.4 8.3 8.3 0 0 1 7.5 7.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
   </svg>
