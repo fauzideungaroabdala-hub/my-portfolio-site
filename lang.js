@@ -1,6 +1,10 @@
 /* ------------------------------------------------------------------
    Language switch: English (default, in the markup) / Italian (data-i18n)
    Two flags are always visible; the one in use is pressed and highlighted.
+
+   Start language: an explicit choice from an earlier visit wins; otherwise
+   the first language the browser asks for that the site speaks (Italian or
+   English), falling back to English.
    ------------------------------------------------------------------ */
 
 (function () {
@@ -14,7 +18,26 @@
     STORE = null;
   }
 
-  var lang = STORE === "it" ? "it" : "en";
+  function chosen() {
+    return STORE === "it" || STORE === "en" ? STORE : null;
+  }
+
+  function browserLanguage() {
+    var list =
+      navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+
+    for (var i = 0; i < list.length; i++) {
+      var tag = String(list[i] || "");
+      if (/^it\b/i.test(tag)) return "it";
+      if (/^en\b/i.test(tag)) return "en";
+    }
+
+    return "en";
+  }
+
+  var lang = chosen() || browserLanguage();
   var buttons = document.querySelectorAll("[data-set-lang]");
 
   // Remember the English originals before anything is swapped
