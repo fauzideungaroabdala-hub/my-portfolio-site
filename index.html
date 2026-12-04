@@ -3,128 +3,422 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fauzi de Ungaro | Portfolio</title>
+  <title>Fauzi de Ungaro | Videomaker &amp; Photographer</title>
+  <meta name="description" content="Fauzi de Ungaro is a solo videomaker and photographer: music videos, live events and real estate films. Idea, shoot, edit and delivery — one person." />
+  <link rel="canonical" href="https://fauzideungaro.com/" />
+  <meta name="theme-color" content="#0b0b0d" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="styles.css"/>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fauzideungaro.com/" />
+  <meta property="og:title" content="Fauzi de Ungaro | Videomaker &amp; Photographer" />
+  <meta property="og:description" content="Music videos, live events and real estate films. One-person crew: idea, shoot, edit, delivery." />
+  <meta property="og:image" content="https://fauzideungaro.com/assets/work/texas-hammer-breaking-borders.jpg" />
+  <meta property="og:image:alt" content="Texas Hammer performing — Breaking Borders, Part 2" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fauzi de Ungaro | Videomaker &amp; Photographer" />
+  <meta name="twitter:description" content="Music videos, live events and real estate films. One-person crew." />
+  <meta name="twitter:image" content="https://fauzideungaro.com/assets/work/texas-hammer-breaking-borders.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2622e'/%3E%3Ctext x='32' y='43' font-family='Archivo,Arial,sans-serif' font-size='26' font-weight='800' fill='%2314100e' text-anchor='middle'%3EFU%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/demo-reel-poster.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Fauzi de Ungaro",
+    "description": "Solo videomaker and photographer: music videos, live events and real estate films.",
+    "url": "https://fauzideungaro.com/",
+    "image": "https://fauzideungaro.com/assets/photo-480.jpg",
+    "email": "fauzideungaro.abdala@gmail.com",
+    "telephone": "+39 333 438 7334",
+    "sameAs": ["https://www.instagram.com/fauzideungaro/"]
+  }
+  </script>
+
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="container nav">
-    <div class="logo">Fauzi de Ungaro</div>
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true">FU</span>
+      <span class="brand__name">
+        Fauzi de Ungaro
+        <small>Videomaker &amp; photographer</small>
+      </span>
+    </a>
 
-    <nav>
-      <a href="real-estate/real-estate.html" class="nav-button">Real Estate</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="real-estate/real-estate.html">Real estate</a>
     </nav>
+
+    <a class="btn btn--accent btn--sm header-cta" href="#contact">Book a shoot</a>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="cover">
-  <video autoplay muted loop playsinline class="cover-video">
-    <source src="assets/demo-reel.mp4" type="video/mp4" />
-  </video>
+<main id="main">
 
-  <div class="cover-text">
-    <h1>
-      Music videos.<br>
-      Live events.<br>
-      Real Estate.<br>
-      <em>One-person crew.</em>
-    </h1>
-  </div>
-</section>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/demo-reel-poster.jpg" data-start="6" aria-hidden="true">
+      <source src="assets/demo-reel.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__scrim"></div>
 
-<!-- CTA -->
-<div class="cta-container">
-  <a href="#contact" class="cta-button">Book a shoot</a>
-</div>
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Music videos · Live events · Real estate</p>
 
-<!-- PARTNERS + ABOUT (RESTORED FULLY) -->
-<section class="partners-about container">
+      <h1 class="hero__title">
+        Music videos.<br />
+        Live events.<br />
+        Real estate.<br />
+        <em>One-person crew.</em>
+      </h1>
 
-  <div class="partners">
-    <h2>Partners</h2>
-    <ul>
-      <li>Texas Hammer</li>
-      <li>Marcio Augusto</li>
-      <li>Leandro Baldissera</li>
-      <li>Casa Nanni</li>
-      <li>Sonora Studio</li>
-      <li>PerBrace BBQ</li>
-      <li>Cultura em Foco</li>
-    </ul>
-  </div>
+      <p class="hero__lede">
+        One idea, one shoot, one delivery — from the first call to a video ready to post.
+      </p>
 
-  <div class="about" id="about">
-    <h2>About Me</h2>
-    <img src="assets/photo.jpg" class="profile-img" />
+      <div class="hero__actions">
+        <a class="btn btn--accent" href="#contact">Book a shoot</a>
+        <a class="btn btn--ghost" href="#work">
+          Watch the work
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
 
+      <ul class="hero__clients" aria-label="Selected partners">
+        <li>Texas Hammer</li>
+        <li>Marcio Augusto</li>
+        <li>Casa Nanni</li>
+        <li>Sonora Studio</li>
+        <li>Leandro Baldissera</li>
+        <li>Cultura em Foco</li>
+        <li>PerBrace BBQ</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WHAT I DO -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">What I do</p>
+          <h2>One person, the whole film.</h2>
+        </div>
+        <p>From a 1-minute clip to a 1-hour video. I can be the producer, the camera, the edit — or just the colorist.</p>
+      </div>
+
+      <div class="services reveal">
+        <article class="service">
+          <p class="service__num">01</p>
+          <h3>Music videos</h3>
+          <p>Clips and performance films with the artist — built around the song, not around a template.</p>
+        </article>
+
+        <article class="service">
+          <p class="service__num">02</p>
+          <h3>Live events</h3>
+          <p>Shows and live sessions covered and cut into something people actually watch to the end.</p>
+        </article>
+
+        <article class="service">
+          <p class="service__num">03</p>
+          <h3>Real estate</h3>
+          <p>Property films for listings and social media, delivered ready to upload.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>Films I made.</h2>
+        </div>
+        <a class="section__link" href="real-estate/real-estate.html">Real estate work →</a>
+      </div>
+
+      <div class="work-grid">
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.youtube.com/watch?v=YFxvbAEpv3Q" data-video="YFxvbAEpv3Q" data-title="Breaking Borders, Part 2 — Texas Hammer">
+            <img src="assets/work/texas-hammer-breaking-borders.jpg" alt="Texas Hammer performing Breaking Borders, Part 2" width="800" height="450" loading="lazy" />
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" /></svg>
+            </span>
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Texas Hammer</p>
+            <h3>Breaking Borders, Part 2</h3>
+            <p class="kind">Countrified Hits — live session</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.youtube.com/watch?v=e7zS_4_ei9k" data-video="e7zS_4_ei9k" data-title="Primeiro Crush — Marcio Augusto">
+            <img src="assets/work/marcio-augusto-primeiro-crush.jpg" alt="Marcio Augusto in the Primeiro Crush music video" width="800" height="450" loading="lazy" />
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" /></svg>
+            </span>
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Marcio Augusto</p>
+            <h3>Primeiro Crush</h3>
+            <p class="kind">Music video</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.youtube.com/watch?v=FlIfiO_-zWE" data-video="FlIfiO_-zWE" data-title="Nova York — Texas Hammer">
+            <img src="assets/work/texas-hammer-nova-york.jpg" alt="Texas Hammer performing the Nova York version" width="800" height="450" loading="lazy" />
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" /></svg>
+            </span>
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Texas Hammer</p>
+            <h3>Nova York</h3>
+            <p class="kind">Agro Rock version</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.youtube.com/watch?v=lBtDyp52UqM" data-video="lBtDyp52UqM" data-title="Any News? — Loop">
+            <img src="assets/work/loop-any-news.jpg" alt="Any News? music video by Loop" width="800" height="450" loading="lazy" />
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" /></svg>
+            </span>
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Loop</p>
+            <h3>Any News?</h3>
+            <p class="kind">Music video</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="section section--tight" id="partners">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Partners</p>
+          <h2>People I work with.</h2>
+        </div>
+      </div>
+
+      <ul class="partners reveal">
+        <li>Texas Hammer</li>
+        <li>Marcio Augusto</li>
+        <li>Leandro Baldissera</li>
+        <li>Casa Nanni</li>
+        <li>Sonora Studio</li>
+        <li>PerBrace BBQ</li>
+        <li>Cultura em Foco</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about">
+      <figure class="about__portrait reveal">
+        <img src="assets/photo-480.jpg" srcset="assets/photo-480.jpg 480w, assets/photo-portrait.jpg 900w" sizes="(max-width: 900px) 90vw, 420px" alt="Portrait of Fauzi de Ungaro" width="900" height="1125" loading="lazy" />
+      </figure>
+
+      <div class="about__body reveal">
+        <p class="eyebrow">About me</p>
+        <h2>I like to keep things simple.</h2>
+
+        <p>
+          Hi, I’m Fauzi de Ungaro, a solo videomaker &amp; photographer.
+        </p>
+
+        <p>
+          We talk about the idea and your project, we set the filming and delivery dates,
+          and finally I deliver the project ready to upload to your social media.
+        </p>
+
+        <p>
+          It could be real estate, cooking or music projects — a 1-minute or a 1-hour video.
+          I can be just the colorist for your project, or the producer.
+        </p>
+
+        <ul class="roles">
+          <li>Videomaker</li>
+          <li>Photographer</li>
+          <li>Colorist</li>
+          <li>Producer</li>
+        </ul>
+
+        <ol class="steps">
+          <li>We talk about the idea and your project.</li>
+          <li>We set the filming and delivery dates.</li>
+          <li>You get the project ready to upload.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s make something.</h2>
+      <p class="lede">
+        WhatsApp is the quickest way to reach me. If you prefer email, send the project,
+        your dates and where it will be posted.
+      </p>
+
+      <div class="contact__grid">
+        <a class="contact-card" href="https://wa.me/393334387334?text=Hi%20Fauzi%2C%20I%20would%20like%20to%20book%20a%20video%20shoot.%20My%20project%20is%3A%20" target="_blank" rel="noopener">
+          <span class="contact-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.5 11.6a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3-.5L4 21l1.7-4.2a8.3 8.3 0 0 1-1.2-4.3 8.4 8.4 0 0 1 8.5-8.4 8.3 8.3 0 0 1 7.5 7.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="contact-card__text">
+            <strong>WhatsApp</strong>
+            <span>+39 333 438 7334</span>
+          </span>
+        </a>
+
+        <a class="contact-card" href="mailto:fauzideungaro.abdala@gmail.com?subject=Video%20project%20enquiry&amp;body=Hi%20Fauzi%2C%0A%0AProject%3A%20%0ADate%20or%20deadline%3A%20%0ALocation%3A%20%0AWhere%20it%20will%20be%20posted%3A%20%0A%0AThanks%2C">
+          <span class="contact-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <path d="m4.5 7.5 7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="contact-card__text">
+            <strong>Email</strong>
+            <span>fauzideungaro.abdala@gmail.com</span>
+          </span>
+        </a>
+
+        <a class="contact-card" href="https://www.instagram.com/fauzideungaro/" target="_blank" rel="noopener">
+          <span class="contact-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="contact-card__text">
+            <strong>Instagram</strong>
+            <span>@fauzideungaro</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Fauzi de Ungaro</p>
     <p>
-      Hi, I’m Fauzi de Ungaro, a solo videomaker & photographer.<br><br>
-
-      I like to keep things simple. We talk about the idea and your project, we set the filming and delivery dates, and finally, I deliver the project ready to upload to your social media.<br><br>
-
-      It could be real estate, cooking, or music projects. It could be a 1-minute or 1-hour video. I can be just the colorist for your project or the producer. The project will be ready.
+      <a href="real-estate/real-estate.html">Real estate</a> ·
+      <a href="mailto:fauzideungaro.abdala@gmail.com">Email</a> ·
+      <a href="#top">Back to top</a>
     </p>
   </div>
+</footer>
 
-</section>
-
-<!-- WORK -->
-<section class="work">
-  <h2 class="work-heading container">Selected Works</h2>
-
-  <div class="video-grid">
-    <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/YFxvbAEpv3Q" allowfullscreen></iframe>
-    </div>
-
-    <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/e7zS_4_ei9k" allowfullscreen></iframe>
-    </div>
-
-    <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/FlIfiO_-zWE" allowfullscreen></iframe>
-    </div>
-
-    <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/lBtDyp52UqM" allowfullscreen></iframe>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact container" id="contact">
-  <h2>Contact</h2>
-
-  <ul class="contact-list">
-    <li><a href="mailto:fauzideungaro.abdala@gmail.com">Email</a></li>
-    <li><a href="https://instagram.com">Instagram</a></li>
-    <li>
-  <i class="fab fa-whatsapp"></i>
-  <a href="https://wa.me/393334387334?text=Hi%20Fauzi,%20I%20would%20like%20to%20book%20a%20video%20shoot%20for%20my%20project" target="_blank">
-    WhatsApp Business
-  </a>
-</li>
-  </ul>
-</section>
+<a class="contact-fab" href="https://wa.me/393334387334?text=Hi%20Fauzi%2C%20I%20would%20like%20to%20book%20a%20video%20shoot.%20My%20project%20is%3A%20" target="_blank" rel="noopener" aria-label="Chat with Fauzi on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M20.5 11.6a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3-.5L4 21l1.7-4.2a8.3 8.3 0 0 1-1.2-4.3 8.4 8.4 0 0 1 8.5-8.4 8.3 8.3 0 0 1 7.5 7.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  </svg>
+  <span>WhatsApp</span>
+</a>
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const sections = document.querySelectorAll("section");
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add("visible");
+  // Click-to-play video cards: no JS -> the card opens YouTube instead
+  document.querySelectorAll(".work-card__media[data-video]").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+      event.preventDefault();
+
+      const frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + card.dataset.video + "?autoplay=1&rel=0";
+      frame.title = card.dataset.title || "Video";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      frame.allowFullscreen = true;
+      card.replaceChildren(frame);
     });
-  }, { threshold: 0.15 });
+  });
 
-  sections.forEach(s => observer.observe(s));
+  // Reveal sections as they enter the viewport
+  const reveals = document.querySelectorAll(".reveal");
+
+  if (!("IntersectionObserver" in window)) {
+    reveals.forEach((el) => el.classList.add("is-visible"));
+  } else {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: "0px 0px -40px 0px" });
+
+    reveals.forEach((el) => observer.observe(el));
+  }
+
+  // Open the hero on its poster frame, so the first paint is never a dark shot
+  document.querySelectorAll("video[data-start]").forEach((video) => {
+    const seek = () => {
+      if (video.readyState > 0) {
+        video.currentTime = Number(video.dataset.start) || 0;
+        video.removeEventListener("loadedmetadata", seek);
+      }
+    };
+    seek();
+    video.addEventListener("loadedmetadata", seek);
+  });
+
+  // Floating contact button: hidden on the hero and over the footer
+  const footer = document.querySelector(".site-footer");
+  const fab = document.querySelector(".contact-fab");
+
+  if (footer && fab) {
+    const syncFab = () => {
+      const overFooter = footer.getBoundingClientRect().top < window.innerHeight;
+      fab.classList.toggle("contact-fab--hidden", window.scrollY < 320 || overFooter);
+    };
+
+    syncFab();
+    window.addEventListener("scroll", syncFab, { passive: true });
+    window.addEventListener("resize", syncFab);
+  }
 });
 </script>
 

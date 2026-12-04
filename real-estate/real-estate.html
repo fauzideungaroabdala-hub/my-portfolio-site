@@ -2,118 +2,340 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Real Estate Videography</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Estate Films | Fauzi de Ungaro</title>
+  <meta name="description" content="Cinematic real estate films for listings and social media: filming, editing and delivery by Fauzi de Ungaro." />
+  <link rel="canonical" href="https://fauzideungaro.com/real-estate/real-estate.html" />
+  <meta name="theme-color" content="#0b0b0d" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet"/>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fauzideungaro.com/real-estate/real-estate.html" />
+  <meta property="og:title" content="Real Estate Films | Fauzi de Ungaro" />
+  <meta property="og:description" content="Cinematic real estate films that highlight space, light and architecture — for listings and social media." />
+  <meta property="og:image" content="https://fauzideungaro.com/assets/work/casa-nanni-villa-secreta.jpg" />
+  <meta property="og:image:alt" content="Casa Nanni — villa on Isola d'Elba" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="../styles.css"/>
-  <link rel="stylesheet" href="styles-real-estate.css"/>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23caa472'/%3E%3Ctext x='32' y='43' font-family='Archivo,Arial,sans-serif' font-size='26' font-weight='800' fill='%2316120b' text-anchor='middle'%3EFU%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="../assets/demo-reel-poster-real-estate.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="styles-real-estate.css" />
+
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 
-<body class="real-estate">
+<body class="theme-gold">
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
-  <div class="container nav">
-    <div class="logo">Fauzi de Ungaro</div>
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark" aria-hidden="true">FU</span>
+      <span class="brand__name">
+        Fauzi de Ungaro
+        <small>Real estate films</small>
+      </span>
+    </a>
 
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="../index.html#contact">Contact</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="../index.html">Portfolio</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
     </nav>
+
+    <a class="btn btn--accent btn--sm header-cta" href="#contact">Book a shoot</a>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="cover">
-  <video autoplay muted loop playsinline class="cover-video">
-    <source src="../assets/demo-reel.mp4">
-  </video>
+<main id="main">
 
-  <div class="cover-text">
-    <h1>
-      Real Estate<br>
-      Videography<br>
-      That sells spaces.
-    </h1>
-  </div>
-</section>
+  <!-- HERO -->
+  <section class="hero">
+    <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="../assets/demo-reel-poster-real-estate.jpg" data-start="85" aria-hidden="true">
+      <source src="../assets/demo-reel.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__scrim"></div>
 
-<!-- CTA -->
-<div class="cta-container">
-  <a href="../index.html#contact" class="cta-button">Book a shoot</a>
-</div>
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Real estate films</p>
 
-<!-- INTRO -->
-<section class="partners-about container">
-  <div class="about">
-    <h2>Real Estate Videography</h2>
+      <h1 class="hero__title">
+        Films that<br />
+        <em>sell spaces.</em>
+      </h1>
 
+      <p class="hero__lede">
+        Cinematic property videos that highlight space, light and architecture —
+        for listings and for social media.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--accent" href="#contact">Book a shoot</a>
+        <a class="btn btn--ghost" href="#work">
+          See the work
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU GET -->
+  <section class="section" id="included">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">What you get</p>
+          <h2>Filmed, edited, ready to post.</h2>
+        </div>
+        <p>From luxury villas to apartments — I handle the filming, the edit, and a delivery made for listings and social media.</p>
+      </div>
+
+      <div class="services reveal">
+        <article class="service">
+          <p class="service__num">01</p>
+          <h3>Filming</h3>
+          <p>Space, light and architecture, filmed to show the property at its best.</p>
+        </article>
+
+        <article class="service">
+          <p class="service__num">02</p>
+          <h3>Editing</h3>
+          <p>The cut, the pacing and the grade — built around how people watch property.</p>
+        </article>
+
+        <article class="service">
+          <p class="service__num">03</p>
+          <h3>Delivery</h3>
+          <p>Delivered in the formats you need for the listing and for social media.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUTUBE -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Property films</p>
+          <h2>Casa Nanni.</h2>
+        </div>
+        <a class="section__link" href="https://www.youtube.com/@casananni" target="_blank" rel="noopener">YouTube channel →</a>
+      </div>
+
+      <div class="work-grid">
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.youtube.com/watch?v=kOs5-bdcbVc" data-video="kOs5-bdcbVc" data-title="A Villa Secreta da Toscana — Casa Nanni">
+            <img src="../assets/work/casa-nanni-villa-secreta.jpg" alt="Casa Nanni — A Villa Secreta da Toscana on Isola d'Elba" width="800" height="450" loading="lazy" />
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" /></svg>
+            </span>
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Casa Nanni</p>
+            <h3>A Villa Secreta da Toscana</h3>
+            <p class="kind">Isola d’Elba — property film</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.youtube.com/watch?v=QES1qadDA5w" data-video="QES1qadDA5w" data-title="Villa Histórica com Vinhedos na Toscana — Casa Nanni">
+            <img src="../assets/work/casa-nanni-villa-historica.jpg" alt="Casa Nanni — historic villa with vineyards in Tuscany" width="800" height="450" loading="lazy" />
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5z" /></svg>
+            </span>
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Casa Nanni</p>
+            <h3>Villa Histórica com Vinhedos</h3>
+            <p class="kind">Toscana — property film</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- REELS -->
+  <section class="section section--tight" id="reels">
+    <div class="wrap">
+      <div class="section__head reveal">
+        <div>
+          <p class="eyebrow">Reels</p>
+          <h2>Vertical cuts.</h2>
+        </div>
+        <a class="section__link" href="https://www.instagram.com/casananni.it/" target="_blank" rel="noopener">Instagram →</a>
+      </div>
+
+      <div class="work-grid">
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DSZhjghjCA5/" target="_blank" rel="noopener" aria-label="Watch real estate reel 1 on Instagram">
+            <img src="../assets/ig1.jpg" alt="Casa Nanni real estate reel 1" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Casa Nanni</p>
+            <h3>Reel · 01</h3>
+            <p class="kind">Vertical property cut</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DPQzSVnDMkE/" target="_blank" rel="noopener" aria-label="Watch real estate reel 2 on Instagram">
+            <img src="../assets/ig2.jpg" alt="Casa Nanni real estate reel 2" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Casa Nanni</p>
+            <h3>Reel · 02</h3>
+            <p class="kind">Vertical property cut</p>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <a class="work-card__media" href="https://www.instagram.com/casananni.it/reel/DTLDRXuDYIE/" target="_blank" rel="noopener" aria-label="Watch real estate reel 3 on Instagram">
+            <img src="../assets/ig3.jpg" alt="Casa Nanni real estate reel 3" width="800" height="450" loading="lazy" />
+          </a>
+          <div class="work-card__meta">
+            <p class="client">Casa Nanni</p>
+            <h3>Reel · 03</h3>
+            <p class="kind">Vertical property cut</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s work together.</h2>
+      <p class="lede">
+        Selling or listing a property? Send me the address and your deadline —
+        WhatsApp is the quickest way to reach me.
+      </p>
+
+      <div class="contact__grid">
+        <a class="contact-card" href="https://wa.me/393334387334?text=Hi%20Fauzi%2C%20I%20need%20a%20real%20estate%20video.%20The%20property%20is%3A%20" target="_blank" rel="noopener">
+          <span class="contact-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.5 11.6a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3-.5L4 21l1.7-4.2a8.3 8.3 0 0 1-1.2-4.3 8.4 8.4 0 0 1 8.5-8.4 8.3 8.3 0 0 1 7.5 7.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="contact-card__text">
+            <strong>WhatsApp</strong>
+            <span>+39 333 438 7334</span>
+          </span>
+        </a>
+
+        <a class="contact-card" href="mailto:fauzideungaro.abdala@gmail.com?subject=Real%20estate%20video%20enquiry&amp;body=Hi%20Fauzi%2C%0A%0AProperty%3A%20%0AListing%20or%20sale%3A%20%0ADeadline%3A%20%0A%0AThanks%2C">
+          <span class="contact-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <path d="m4.5 7.5 7.5 5.5 7.5-5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="contact-card__text">
+            <strong>Email</strong>
+            <span>fauzideungaro.abdala@gmail.com</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Fauzi de Ungaro</p>
     <p>
-      I create cinematic real estate videos that highlight space, light, and architecture.
-      My goal is to help properties stand out and attract buyers through strong visual storytelling.
-      <br><br>
-      From luxury villas to apartments, I handle filming, editing, and delivery optimized for social media and listings.
+      <a href="../index.html">Portfolio</a> ·
+      <a href="mailto:fauzideungaro.abdala@gmail.com">Email</a> ·
+      <a href="#top">Back to top</a>
     </p>
   </div>
-</section>
+</footer>
 
-<!-- WORK -->
-<section class="work">
-  <h2 class="work-heading container">YouTube Projects</h2>
-
-  <div class="video-grid">
-    <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/kOs5-bdcbVc" allowfullscreen></iframe>
-    </div>
-
-    <div class="video-box">
-      <iframe src="https://www.youtube.com/embed/QES1qadDA5w" allowfullscreen></iframe>
-    </div>
-  </div>
-</section>
-
-<section class="work">
-  <h2 class="work-heading container">Instagram Reels</h2>
-
-  <div class="video-grid">
-
-    <div class="video-box">
-      <a href="https://www.instagram.com/casananni.it/reel/DSZhjghjCA5/" target="_blank">
-        <img src="../assets/ig1.jpg" alt="Real Estate Reel 1">
-      </a>
-    </div>
-
-    <div class="video-box">
-      <a href="https://www.instagram.com/casananni.it/reel/DPQzSVnDMkE/" target="_blank">
-        <img src="../assets/ig2.jpg" alt="Real Estate Reel 2">
-      </a>
-    </div>
-
-    <div class="video-box">
-      <a href="https://www.instagram.com/casananni.it/reel/DTLDRXuDYIE/" target="_blank">
-        <img src="../assets/ig3.jpg" alt="Real Estate Reel 3">
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<section class="contact container">
-  <h2>Let’s Work Together</h2>
-</section>
+<a class="contact-fab" href="https://wa.me/393334387334?text=Hi%20Fauzi%2C%20I%20need%20a%20real%20estate%20video.%20The%20property%20is%3A%20" target="_blank" rel="noopener" aria-label="Chat with Fauzi on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M20.5 11.6a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3-.5L4 21l1.7-4.2a8.3 8.3 0 0 1-1.2-4.3 8.4 8.4 0 0 1 8.5-8.4 8.3 8.3 0 0 1 7.5 7.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  </svg>
+  <span>WhatsApp</span>
+</a>
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const sections = document.querySelectorAll("section");
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add("visible");
+  // Click-to-play video cards: no JS -> the card opens YouTube instead
+  document.querySelectorAll(".work-card__media[data-video]").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+      event.preventDefault();
+
+      const frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + card.dataset.video + "?autoplay=1&rel=0";
+      frame.title = card.dataset.title || "Video";
+      frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      frame.allowFullscreen = true;
+      card.replaceChildren(frame);
     });
-  }, { threshold: 0.15 });
+  });
 
-  sections.forEach(s => observer.observe(s));
+  const reveals = document.querySelectorAll(".reveal");
+
+  if (!("IntersectionObserver" in window)) {
+    reveals.forEach((el) => el.classList.add("is-visible"));
+  } else {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: "0px 0px -40px 0px" });
+
+    reveals.forEach((el) => observer.observe(el));
+  }
+
+  // Open the hero on its poster frame, so the first paint is never a dark shot
+  document.querySelectorAll("video[data-start]").forEach((video) => {
+    const seek = () => {
+      if (video.readyState > 0) {
+        video.currentTime = Number(video.dataset.start) || 0;
+        video.removeEventListener("loadedmetadata", seek);
+      }
+    };
+    seek();
+    video.addEventListener("loadedmetadata", seek);
+  });
+
+  // Floating contact button: hidden on the hero and over the footer
+  const footer = document.querySelector(".site-footer");
+  const fab = document.querySelector(".contact-fab");
+
+  if (footer && fab) {
+    const syncFab = () => {
+      const overFooter = footer.getBoundingClientRect().top < window.innerHeight;
+      fab.classList.toggle("contact-fab--hidden", window.scrollY < 320 || overFooter);
+    };
+
+    syncFab();
+    window.addEventListener("scroll", syncFab, { passive: true });
+    window.addEventListener("resize", syncFab);
+  }
 });
 </script>
 
